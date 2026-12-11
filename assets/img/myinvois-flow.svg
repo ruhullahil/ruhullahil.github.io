@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="Inter, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#151515"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="560" fill="#e6e5e2"/>
+
+  <text x="40" y="52" font-size="15" font-weight="700" fill="#6b6a67" letter-spacing="2">SENDING</text>
+
+  <!-- row 1 -->
+  <g>
+    <rect x="40" y="72" width="240" height="120" rx="18" fill="#f2f1ee" stroke="#151515" stroke-width="2"/>
+    <text x="160" y="118" font-size="20" font-weight="800" text-anchor="middle" fill="#151515">Odoo sale</text>
+    <text x="160" y="146" font-size="15" text-anchor="middle" fill="#4a4947">POS order or invoice</text>
+    <text x="160" y="168" font-size="15" text-anchor="middle" fill="#4a4947">is confirmed</text>
+  </g>
+  <g>
+    <rect x="330" y="72" width="240" height="120" rx="18" fill="#f2f1ee" stroke="#151515" stroke-width="2"/>
+    <text x="450" y="118" font-size="20" font-weight="800" text-anchor="middle" fill="#151515">Build + fingerprint</text>
+    <text x="450" y="146" font-size="15" text-anchor="middle" fill="#4a4947">UBL document, SHA-256,</text>
+    <text x="450" y="168" font-size="15" text-anchor="middle" fill="#4a4947">skip if already queued</text>
+  </g>
+  <g>
+    <rect x="620" y="72" width="240" height="120" rx="18" fill="#cfcecb" stroke="#151515" stroke-width="2"/>
+    <text x="740" y="118" font-size="20" font-weight="800" text-anchor="middle" fill="#151515">Queue</text>
+    <text x="740" y="146" font-size="15" text-anchor="middle" fill="#4a4947">pending documents</text>
+    <text x="740" y="168" font-size="15" text-anchor="middle" fill="#4a4947">wait for the next batch</text>
+  </g>
+  <g>
+    <rect x="910" y="72" width="250" height="120" rx="18" fill="#151515"/>
+    <text x="1035" y="118" font-size="20" font-weight="800" text-anchor="middle" fill="#e6e5e2">Batch submit</text>
+    <text x="1035" y="146" font-size="15" text-anchor="middle" fill="#cfcecb">up to 100 documents,</text>
+    <text x="1035" y="168" font-size="15" text-anchor="middle" fill="#cfcecb">under 5 MB, one request</text>
+  </g>
+  <line x1="282" y1="132" x2="326" y2="132" stroke="#151515" stroke-width="2.5" marker-end="url(#a)"/>
+  <line x1="572" y1="132" x2="616" y2="132" stroke="#151515" stroke-width="2.5" marker-end="url(#a)"/>
+  <line x1="862" y1="132" x2="906" y2="132" stroke="#151515" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <!-- MyInvois -->
+  <rect x="910" y="250" width="250" height="90" rx="45" fill="#8d8c89"/>
+  <text x="1035" y="290" font-size="20" font-weight="800" text-anchor="middle" fill="#ffffff">MyInvois (LHDN)</text>
+  <text x="1035" y="316" font-size="15" text-anchor="middle" fill="#f2f1ee">validates each document</text>
+  <line x1="1035" y1="194" x2="1035" y2="246" stroke="#151515" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <!-- row 2 -->
+  <text x="40" y="236" font-size="15" font-weight="700" fill="#6b6a67" letter-spacing="2">RESULT</text>
+  <g>
+    <rect x="620" y="250" width="240" height="90" rx="18" fill="#f2f1ee" stroke="#151515" stroke-width="2"/>
+    <text x="740" y="288" font-size="20" font-weight="800" text-anchor="middle" fill="#151515">Poll status</text>
+    <text x="740" y="314" font-size="15" text-anchor="middle" fill="#4a4947">valid / invalid per document</text>
+  </g>
+  <g>
+    <rect x="330" y="250" width="240" height="90" rx="18" fill="#f2f1ee" stroke="#151515" stroke-width="2"/>
+    <text x="450" y="288" font-size="20" font-weight="800" text-anchor="middle" fill="#151515">Store exactly</text>
+    <text x="450" y="314" font-size="15" text-anchor="middle" fill="#4a4947">sent JSON, hash, UUID, long ID</text>
+  </g>
+  <g>
+    <rect x="40" y="250" width="240" height="90" rx="18" fill="#f2f1ee" stroke="#151515" stroke-width="2"/>
+    <text x="160" y="288" font-size="20" font-weight="800" text-anchor="middle" fill="#151515">QR on receipt</text>
+    <text x="160" y="314" font-size="15" text-anchor="middle" fill="#4a4947">customer can verify it</text>
+  </g>
+  <line x1="906" y1="295" x2="864" y2="295" stroke="#151515" stroke-width="2.5" marker-end="url(#a)"/>
+  <line x1="616" y1="295" x2="574" y2="295" stroke="#151515" stroke-width="2.5" marker-end="url(#a)"/>
+  <line x1="326" y1="295" x2="284" y2="295" stroke="#151515" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <!-- invalid loop -->
+  <path d="M740 342 C740 400, 740 410, 740 412" stroke="#151515" stroke-width="2" stroke-dasharray="6 6" fill="none" marker-end="url(#a)"/>
+  <rect x="600" y="414" width="280" height="56" rx="14" fill="none" stroke="#151515" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="740" y="448" font-size="15" text-anchor="middle" fill="#151515">invalid: show the error, fix, re-queue</text>
+
+  <!-- receiving -->
+  <text x="40" y="430" font-size="15" font-weight="700" fill="#6b6a67" letter-spacing="2">RECEIVING</text>
+  <rect x="40" y="450" width="500" height="70" rx="18" fill="#cfcecb"/>
+  <text x="290" y="483" font-size="18" font-weight="800" text-anchor="middle" fill="#151515">Pull documents issued to the store</text>
+  <text x="290" y="506" font-size="15" text-anchor="middle" fill="#4a4947">from MyInvois and turn them into vendor bills</text>
+</svg>
