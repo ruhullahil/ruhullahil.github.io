@@ -1,0 +1,24 @@
+---
+layout: null
+---
+# Md. Ruhullahil Kabir (Toru)
+
+> Senior Odoo developer in Dhaka, Bangladesh. Six years building on Odoo 13 to 20: custom modules, accounting flows, manufacturing and inventory, portals, OWL dashboards, reports and API integrations. Open to remote roles.
+
+## About
+
+- [Portfolio home]({{ '/' | absolute_url }}): projects, experience, skills and contact
+- [CV (PDF)]({{ '/Md_Ruhullahil_Kabir_CV.pdf' | absolute_url }})
+- Current role: Senior Software Engineer at Bista Solutions (Odoo 18, 19, 20, AI agent modules)
+- Skills: Odoo, Python, OWL, QWeb, PostgreSQL, JavaScript, Django REST Framework, FastAPI
+- Contact: ruhullahilkabir@gmail.com
+- GitHub: https://github.com/ruhullahil
+- LinkedIn: https://www.linkedin.com/in/ruhullahil-kabir-8a9b5510a/
+
+## Blog posts
+
+{% for post in site.posts %}- [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.description }}
+{% endfor %}
+## Open source
+
+- [Micro Credit Business](https://apps.odoo.com/apps/modules/20.0/micro_credit_business): free Odoo 20 module for savings and credit cooperatives, built on double-entry accounting

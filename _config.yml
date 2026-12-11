@@ -16,12 +16,16 @@ kramdown:
 
 plugins:
   - jekyll-feed
+  - jekyll-sitemap
 feed:
   path: blog/feed.xml
 
 defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
+
+# Used for link previews (LinkedIn, X, Slack) and search results
+image: /assets/img/og-cover.png
 
 exclude:
   - README.md
