@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" font-family="Inter, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#151515"/>
+    </marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0B6B3A"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="470" fill="#e6e5e2"/>
+
+  <text x="40" y="52" font-size="15" font-weight="700" fill="#6b6a67" letter-spacing="2">HOW SEED TRAVELS</text>
+
+  <!-- chain -->
+  <g>
+    <rect x="40" y="72" width="160" height="110" rx="18" fill="#f2f1ee" stroke="#151515" stroke-width="2"/>
+    <text x="120" y="122" font-size="19" font-weight="800" text-anchor="middle" fill="#151515">Research</text>
+    <text x="120" y="148" font-size="15" text-anchor="middle" fill="#4a4947">new varieties</text>
+
+    <rect x="232" y="72" width="160" height="110" rx="18" fill="#f2f1ee" stroke="#151515" stroke-width="2"/>
+    <text x="312" y="122" font-size="19" font-weight="800" text-anchor="middle" fill="#151515">Production</text>
+    <text x="312" y="148" font-size="15" text-anchor="middle" fill="#4a4947">contract farms</text>
+
+    <rect x="424" y="72" width="160" height="110" rx="18" fill="#f2f1ee" stroke="#151515" stroke-width="2"/>
+    <text x="504" y="122" font-size="19" font-weight="800" text-anchor="middle" fill="#151515">Processing</text>
+    <text x="504" y="148" font-size="15" text-anchor="middle" fill="#4a4947">clean, test, pack</text>
+
+    <rect x="616" y="72" width="160" height="110" rx="18" fill="#dcefe2" stroke="#0B6B3A" stroke-width="3"/>
+    <text x="696" y="122" font-size="19" font-weight="800" text-anchor="middle" fill="#151515">Dealer</text>
+    <text x="696" y="148" font-size="15" text-anchor="middle" fill="#4a4947">orders stock</text>
+
+    <rect x="808" y="72" width="160" height="110" rx="18" fill="#dcefe2" stroke="#0B6B3A" stroke-width="3"/>
+    <text x="888" y="122" font-size="19" font-weight="800" text-anchor="middle" fill="#151515">Village shop</text>
+    <text x="888" y="148" font-size="15" text-anchor="middle" fill="#4a4947">sells the packet</text>
+
+    <rect x="1000" y="72" width="160" height="110" rx="18" fill="#dcefe2" stroke="#0B6B3A" stroke-width="3"/>
+    <text x="1080" y="122" font-size="19" font-weight="800" text-anchor="middle" fill="#151515">Farmer</text>
+    <text x="1080" y="148" font-size="15" text-anchor="middle" fill="#4a4947">sows, harvests</text>
+  </g>
+  <g stroke="#151515" stroke-width="2" fill="none" marker-end="url(#a)">
+    <path d="M200 127 H228"/><path d="M392 127 H420"/><path d="M584 127 H612"/><path d="M776 127 H804"/><path d="M968 127 H996"/>
+  </g>
+
+  <!-- information lines -->
+  <g stroke="#0B6B3A" stroke-width="2.5" fill="none" stroke-dasharray="7 6" marker-end="url(#g)">
+    <path d="M696 330 V188"/><path d="M888 330 V188"/><path d="M1080 330 V188"/>
+  </g>
+  <text x="590" y="250" font-size="16" text-anchor="end" fill="#4a4947">They all need the same facts:</text>
+  <text x="590" y="274" font-size="16" text-anchor="end" fill="#4a4947">variety, sowing time, seed rate,</text>
+  <text x="590" y="298" font-size="16" text-anchor="end" fill="#4a4947">harvest window, price, where to buy</text>
+
+  <!-- website -->
+  <rect x="40" y="336" width="1120" height="96" rx="18" fill="#0B6B3A"/>
+  <text x="600" y="378" font-size="21" font-weight="800" text-anchor="middle" fill="#ffffff">The seed company's website on Odoo</text>
+  <text x="600" y="408" font-size="16" text-anchor="middle" fill="#dcefe2">one place for every variety, readable on a cheap phone, fed by the same products the sales team uses</text>
+</svg>
