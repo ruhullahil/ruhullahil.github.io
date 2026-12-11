@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" font-family="Inter, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#151515"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#495C29"/></marker>
+  </defs>
+  <rect width="1200" height="620" fill="#e6e5e2"/>
+
+  <text x="40" y="52" font-size="15" font-weight="700" fill="#6b6a67" letter-spacing="2">BEFORE: A FACEBOOK PAGE AND A PHONE</text>
+  <g>
+    <rect x="40" y="72" width="240" height="110" rx="18" fill="#f2f1ee" stroke="#151515" stroke-width="2"/>
+    <text x="160" y="120" font-size="19" font-weight="800" text-anchor="middle" fill="#151515">Facebook post</text>
+    <text x="160" y="146" font-size="15" text-anchor="middle" fill="#4a4947">"Inbox for price"</text>
+    <rect x="330" y="72" width="240" height="110" rx="18" fill="#f2f1ee" stroke="#151515" stroke-width="2"/>
+    <text x="450" y="120" font-size="19" font-weight="800" text-anchor="middle" fill="#151515">Messages and calls</text>
+    <text x="450" y="146" font-size="15" text-anchor="middle" fill="#4a4947">price, address, change</text>
+    <rect x="620" y="72" width="240" height="110" rx="18" fill="#f2f1ee" stroke="#151515" stroke-width="2"/>
+    <text x="740" y="120" font-size="19" font-weight="800" text-anchor="middle" fill="#151515">Notebook or Excel</text>
+    <text x="740" y="146" font-size="15" text-anchor="middle" fill="#4a4947">typed in by hand</text>
+    <rect x="910" y="72" width="250" height="110" rx="18" fill="#f7e3df" stroke="#b3261e" stroke-width="2" stroke-dasharray="7 6"/>
+    <text x="1035" y="112" font-size="17" font-weight="800" text-anchor="middle" fill="#8c1d18">Lost on the way</text>
+    <text x="1035" y="137" font-size="14" text-anchor="middle" fill="#8c1d18">which product sells?</text>
+    <text x="1035" y="157" font-size="14" text-anchor="middle" fill="#8c1d18">who buys again? which post worked?</text>
+  </g>
+  <g stroke="#151515" stroke-width="2" fill="none" marker-end="url(#a)">
+    <path d="M280 127 H326"/><path d="M570 127 H616"/><path d="M860 127 H906"/>
+  </g>
+
+  <text x="40" y="262" font-size="15" font-weight="700" fill="#6b6a67" letter-spacing="2">AFTER: THE SHOP ON ODOO</text>
+  <g>
+    <rect x="40" y="282" width="240" height="110" rx="18" fill="#f2f1ee" stroke="#151515" stroke-width="2"/>
+    <text x="160" y="330" font-size="19" font-weight="800" text-anchor="middle" fill="#151515">Post with a link</text>
+    <text x="160" y="356" font-size="15" text-anchor="middle" fill="#4a4947">campaign in the URL</text>
+    <rect x="330" y="282" width="240" height="110" rx="18" fill="#f2f1ee" stroke="#151515" stroke-width="2"/>
+    <text x="450" y="330" font-size="19" font-weight="800" text-anchor="middle" fill="#151515">Website order</text>
+    <text x="450" y="356" font-size="15" text-anchor="middle" fill="#4a4947">customer fills it in</text>
+    <rect x="620" y="282" width="240" height="110" rx="18" fill="#495C29"/>
+    <text x="740" y="330" font-size="19" font-weight="800" text-anchor="middle" fill="#ffffff">Sale order in Odoo</text>
+    <text x="740" y="356" font-size="15" text-anchor="middle" fill="#dcefe2">one record, nothing retyped</text>
+  </g>
+  <g stroke="#151515" stroke-width="2" fill="none" marker-end="url(#a)">
+    <path d="M280 337 H326"/><path d="M570 337 H616"/>
+  </g>
+  <g stroke="#495C29" stroke-width="2.5" fill="none" marker-end="url(#g)">
+    <path d="M860 312 C 890 312, 890 300, 906 300"/>
+    <path d="M860 337 H906"/>
+    <path d="M860 362 C 890 362, 890 374, 906 374"/>
+  </g>
+  <g>
+    <rect x="910" y="272" width="250" height="44" rx="12" fill="#dcefe2" stroke="#495C29" stroke-width="2"/>
+    <text x="1035" y="300" font-size="16" font-weight="700" text-anchor="middle" fill="#151515">Product: sold, in stock</text>
+    <rect x="910" y="320" width="250" height="34" rx="12" fill="#dcefe2" stroke="#495C29" stroke-width="2"/>
+    <text x="1035" y="343" font-size="16" font-weight="700" text-anchor="middle" fill="#151515">Customer: every order</text>
+    <rect x="910" y="358" width="250" height="44" rx="12" fill="#dcefe2" stroke="#495C29" stroke-width="2"/>
+    <text x="1035" y="386" font-size="16" font-weight="700" text-anchor="middle" fill="#151515">Campaign: orders, revenue</text>
+  </g>
+
+  <rect x="40" y="440" width="1120" height="140" rx="18" fill="#f2f1ee" stroke="#151515" stroke-width="2"/>
+  <text x="600" y="482" font-size="20" font-weight="800" text-anchor="middle" fill="#151515">The question the owner can finally answer</text>
+  <text x="600" y="518" font-size="17" text-anchor="middle" fill="#4a4947">"Last month the honey post brought 40 orders, 12 from people who had bought before,</text>
+  <text x="600" y="544" font-size="17" text-anchor="middle" fill="#4a4947">and we will run out of mustard oil in a week."  (an example of the report, not real data)</text>
+</svg>
