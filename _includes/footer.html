@@ -1,0 +1,20 @@
+<footer>
+  <div class="wrap foot-row">
+    <span>© <span id="year">{{ site.time | date: "%Y" }}</span> Md. Ruhullahil Kabir · Dhaka, Bangladesh</span>
+    <div class="socials">
+      <a href="https://github.com/ruhullahil" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/ruhullahil-kabir-8a9b5510a" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://twitter.com/ruhullahil" target="_blank" rel="noopener">X</a>
+      <a href="{{ '/blog/feed.xml' | relative_url }}">RSS</a>
+      <a href="mailto:ruhullahilkabir@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const io = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>

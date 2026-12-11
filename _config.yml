@@ -1,0 +1,28 @@
+# Site settings, used by the blog pages and the RSS feed
+title: Toru · Odoo Developer
+description: Notes from building on Odoo by Md. Ruhullahil Kabir (Toru), a Sr. Odoo Developer in Dhaka.
+author: Md. Ruhullahil Kabir
+url: https://ruhullahil.github.io
+baseurl: ""
+
+# Each post lives at /blog/<year>/<month>/<title>/
+permalink: /blog/:year/:month/:title/
+
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+plugins:
+  - jekyll-feed
+feed:
+  path: blog/feed.xml
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+exclude:
+  - README.md
+  - BLOG_GUIDE.md

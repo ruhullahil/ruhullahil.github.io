@@ -1,3 +1,6 @@
+---
+# Front matter (even empty) tells Jekyll to process this page, so the latest blog posts can be listed
+---
 <!doctype html>
 <html lang="en">
 <head>
@@ -14,270 +17,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@700;800;900&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --paper: #e6e5e2;
-    --paper-2: #dddcd8;
-    --card: rgba(255, 255, 255, .34);
-    --card-hover: rgba(255, 255, 255, .58);
-    --edge: rgba(20, 20, 20, .08);
-    --ink: #151515;
-    --muted: #5d5d5f;
-    --soft: #8b8b8e;
-    /* Shape greys, from light to dark */
-    --g1: #b3b3b6;
-    --g2: #929295;
-    --g3: #727275;
-    --g4: #4e4e51;
-    --g5: #2e2e30;
-    --display: 'Inter Tight', 'Arial Black', sans-serif;
-    --body: 'Inter', system-ui, -apple-system, sans-serif;
-    --max: 1200px;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body {
-    font-family: var(--body);
-    background: var(--paper);
-    color: var(--ink);
-    line-height: 1.6;
-    font-size: 16px;
-    -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
-  }
-  /* Paper grain */
-  body::before {
-    content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 0; opacity: .35; mix-blend-mode: multiply;
-    background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
-  }
-  main, nav, footer { position: relative; z-index: 1; }
-  a { color: inherit; text-decoration: none; }
-  ::selection { background: var(--ink); color: var(--paper); }
-  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 28px; }
-  .display { font-family: var(--display); font-weight: 800; text-transform: uppercase; letter-spacing: -.035em; line-height: .95; }
-  .num { font-size: 13px; color: var(--soft); font-weight: 500; letter-spacing: .02em; }
-
-  /* Shapes */
-  .shape { display: inline-block; flex-shrink: 0; }
-  .star { width: 1em; height: 1em; color: var(--g1); }
-  .pill { width: 1.35em; height: .62em; border-radius: 99px; background: var(--g3); transform: rotate(-8deg); }
-  .tri { width: .95em; height: .95em; color: var(--g2); }
-  .diamond { width: .7em; height: .7em; border-radius: .12em; background: var(--g4); transform: rotate(45deg); }
-  .dot { width: .7em; height: .7em; border-radius: 50%; background: var(--g3); }
-  .sq { width: .7em; height: .7em; border-radius: .16em; background: var(--g2); }
-  .float { animation: float 6s ease-in-out infinite; }
-  .float.d2 { animation-delay: -2s; }
-  .float.d3 { animation-delay: -4s; }
-  @keyframes float { 50% { translate: 0 -8px; } }
-
-  /* Nav */
-  nav { padding: 22px 0; }
-  .nav { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-  .brand { font-family: var(--display); font-weight: 900; font-size: 22px; letter-spacing: -.03em; display: flex; align-items: center; gap: 8px; }
-  .brand .star { font-size: 18px; color: var(--g3); }
-  .links { display: flex; gap: 28px; align-items: center; }
-  .links a { font-size: 14.5px; font-weight: 500; color: var(--muted); transition: color .2s; }
-  .links a:hover { color: var(--ink); }
-  .links a.btn-ink, .links a.btn-ink:hover { color: var(--paper); }
-
-  .btn {
-    display: inline-flex; align-items: center; gap: 10px; padding: 13px 22px; border-radius: 99px;
-    font-weight: 600; font-size: 15px; border: 1.5px solid var(--ink); transition: transform .2s, background .2s, color .2s;
-    white-space: nowrap;
-  }
-  .btn svg { width: 17px; height: 17px; }
-  .btn-ink { background: var(--ink); color: var(--paper); }
-  .btn-ink:hover { transform: translateY(-2px); background: #000; }
-  .btn-line:hover { background: var(--ink); color: var(--paper); }
-  .btn-sm { padding: 9px 18px; font-size: 14px; }
-
-  /* Hero */
-  .hero { position: relative; padding: 70px 0 40px; min-height: calc(100vh - 80px); display: flex; flex-direction: column; justify-content: center; }
-  .stack-title { font-size: clamp(40px, 8.6vw, 116px); display: grid; gap: .1em; width: fit-content; max-width: 100%; margin: 0 auto; position: relative; }
-  .stack-title .line { display: flex; align-items: center; gap: .22em; white-space: nowrap; }
-  .stack-title .l1 { padding-left: 1.1em; }
-  .stack-title .l2 { padding-left: 0; }
-  .stack-title .l3 { padding-left: 1.55em; }
-  .squiggle { position: absolute; width: 1.75em; top: -.75em; right: .1em; color: var(--g2); }
-  .squiggle path { stroke-dasharray: 900; stroke-dashoffset: 900; animation: draw 1.8s .5s ease forwards; }
-  @keyframes draw { to { stroke-dashoffset: 0; } }
-  .hero-foot {
-    display: flex; justify-content: space-between; align-items: flex-end; gap: 30px; flex-wrap: wrap;
-    margin-top: 90px; padding-top: 28px; border-top: 1.5px solid var(--ink);
-  }
-  .hero-foot p { max-width: 560px; font-size: 18px; color: var(--muted); }
-  .hero-foot p b { color: var(--ink); font-weight: 600; }
-  .actions { display: flex; gap: 12px; flex-wrap: wrap; }
-
-  /* Sections */
-  section { padding: 110px 0; }
-  .sec-title { font-size: clamp(40px, 6vw, 72px); margin-bottom: 18px; display: flex; align-items: center; gap: .3em; }
-  .sec-title .shape { font-size: .55em; }
-  .sec-lead { max-width: 620px; color: var(--muted); font-size: 18px; margin-bottom: 56px; }
-
-  /* Cards */
-  .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
-  .card {
-    background: var(--card); border: 1px solid var(--edge); border-radius: 16px; padding: 24px 24px 26px;
-    display: flex; flex-direction: column; transition: background .25s, transform .25s; min-height: 330px;
-    backdrop-filter: blur(2px);
-  }
-  a.card:hover { background: var(--card-hover); transform: translateY(-4px); }
-  .card h3 { font-family: var(--display); font-weight: 800; text-transform: uppercase; font-size: 20px; letter-spacing: -.02em; line-height: 1.1; margin: 10px 0 20px; }
-  .card .shape { font-size: 34px; margin-bottom: 22px; }
-  .card p { color: var(--muted); font-size: 15px; flex: 1; }
-  .card .foot { display: flex; justify-content: space-between; align-items: center; margin-top: 22px; font-size: 13px; color: var(--soft); font-weight: 500; }
-  .card .foot svg { width: 18px; height: 18px; color: var(--ink); transition: transform .25s; }
-  a.card:hover .foot svg { transform: translate(3px, -3px); }
-  .more { margin-top: 26px; color: var(--muted); font-size: 15px; }
-  .more a { color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
-
-  /* About */
-  .about { display: grid; grid-template-columns: 1fr 1.2fr; gap: 70px; align-items: start; }
-  .about-text p { font-size: 19px; color: var(--muted); margin-bottom: 20px; }
-  .about-text p:first-child { font-size: 24px; color: var(--ink); line-height: 1.45; letter-spacing: -.01em; }
-  .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 10px; }
-  .fact { background: var(--card); border: 1px solid var(--edge); border-radius: 14px; padding: 20px; }
-  .fact b { display: block; font-family: var(--display); font-weight: 900; font-size: 38px; letter-spacing: -.04em; line-height: 1; margin-bottom: 6px; }
-  .fact span { font-size: 14px; color: var(--muted); }
-
-  /* Case study */
-  .case { background: var(--card); border: 1px solid var(--edge); border-radius: 22px; overflow: hidden; }
-  .case-top { padding: 44px 44px 0; display: flex; justify-content: space-between; gap: 30px; flex-wrap: wrap; align-items: flex-start; }
-  .case-top h3 { font-size: clamp(34px, 4.6vw, 58px); }
-  .case-meta { display: flex; gap: 32px; flex-wrap: wrap; }
-  .case-meta div { font-size: 14px; color: var(--muted); }
-  .case-meta b { display: block; color: var(--ink); font-size: 15px; }
-  .case-body { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 40px; border-top: 1px solid var(--edge); }
-  .case-col { padding: 34px 44px 40px; border-right: 1px solid var(--edge); }
-  .case-col:last-child { border-right: 0; }
-  .case-col h4 { font-family: var(--display); font-weight: 800; text-transform: uppercase; font-size: 15px; letter-spacing: .02em; margin-bottom: 14px; display: flex; align-items: center; gap: 10px; }
-  .case-col h4 .shape { font-size: 16px; }
-  .case-col p, .case-col li { color: var(--muted); font-size: 15.5px; }
-  .case-col ul { list-style: none; display: grid; gap: 9px; }
-  .case-col li { padding-left: 18px; position: relative; }
-  .case-col li::before { content: ''; position: absolute; left: 0; top: .62em; width: 7px; height: 7px; border-radius: 2px; background: var(--g3); transform: rotate(45deg); }
-  .ledger {
-    margin: 0 44px 44px; background: var(--paper); border: 1px solid var(--edge); border-radius: 14px;
-    font-family: ui-monospace, 'SFMono-Regular', Menlo, monospace; font-size: 13px; overflow: hidden;
-  }
-  .ledger-cap { display: flex; justify-content: space-between; padding: 13px 20px; border-bottom: 1px solid var(--edge); color: var(--muted); font-size: 12px; }
-  .lrow { display: grid; grid-template-columns: 1fr 90px 90px; padding: 10px 20px; border-bottom: 1px solid var(--edge); }
-  .lrow span:not(:first-child) { text-align: right; }
-  .lrow.head { color: var(--soft); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; }
-  .lrow.total { border-bottom: 0; font-weight: 600; background: var(--paper-2); }
-
-  /* Experience */
-  .jobs { display: grid; gap: 14px; }
-  .job {
-    display: grid; grid-template-columns: 70px 1.05fr 1.6fr; gap: 30px; align-items: start;
-    background: var(--card); border: 1px solid var(--edge); border-radius: 16px; padding: 28px 30px; transition: background .25s;
-  }
-  .job:hover { background: var(--card-hover); }
-  .job .shape { font-size: 28px; margin-top: 4px; }
-  .job h3 { font-family: var(--display); font-weight: 800; text-transform: uppercase; font-size: 21px; letter-spacing: -.02em; line-height: 1.15; }
-  .job .where { font-weight: 600; margin-top: 6px; }
-  .job .when { color: var(--soft); font-size: 14px; margin-top: 2px; }
-  .job p { color: var(--muted); font-size: 16px; }
-  .now { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: var(--ink); color: var(--paper); padding: 3px 9px; border-radius: 99px; margin-left: 6px; vertical-align: 3px; }
-
-  /* Services */
-  .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-  .services .card { min-height: 0; }
-
-  /* Stack */
-  .chips { display: flex; flex-wrap: wrap; gap: 10px; }
-  .chip { padding: 10px 18px; border-radius: 99px; border: 1.5px solid var(--ink); font-weight: 600; font-size: 15px; transition: all .2s; }
-  .chip:hover { background: var(--ink); color: var(--paper); }
-  .chip.soft { border-color: var(--g1); color: var(--muted); font-weight: 500; }
-  .chip.soft:hover { background: var(--g1); color: var(--ink); }
-  .stack-group { margin-bottom: 28px; }
-  .stack-group .num { display: block; margin-bottom: 12px; }
-
-  /* Contact */
-  .contact { text-align: center; padding: 130px 0 120px; }
-  .contact .big { font-size: clamp(56px, 13vw, 170px); display: flex; align-items: center; justify-content: center; gap: .18em; flex-wrap: wrap; margin-bottom: 30px; }
-  .contact p { color: var(--muted); font-size: 19px; max-width: 560px; margin: 0 auto 34px; }
-  .mail { display: inline-block; font-family: var(--display); font-weight: 800; font-size: clamp(20px, 3.2vw, 34px); letter-spacing: -.02em; margin-bottom: 36px; border-bottom: 3px solid var(--g1); transition: border-color .2s; word-break: break-all; }
-  .mail:hover { border-color: var(--ink); }
-  .contact .actions { justify-content: center; }
-
-  footer { border-top: 1.5px solid var(--ink); padding: 26px 0 34px; }
-  .foot-row { display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; font-size: 14px; color: var(--muted); }
-  .socials { display: flex; gap: 22px; flex-wrap: wrap; }
-  .socials a { font-weight: 600; color: var(--ink); }
-  .socials a:hover { text-decoration: underline; text-underline-offset: 4px; }
-
-  /* Reveal */
-  .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s ease, transform .8s ease; }
-  .reveal.in { opacity: 1; transform: none; }
-  @media (prefers-reduced-motion: reduce) {
-    .reveal { opacity: 1; transform: none; transition: none; }
-    .float { animation: none; }
-    .squiggle path { animation: none; stroke-dashoffset: 0; }
-    html { scroll-behavior: auto; }
-  }
-
-  /* Tablet */
-  @media (max-width: 1000px) {
-    .cards { grid-template-columns: repeat(2, 1fr); }
-    .services { grid-template-columns: repeat(2, 1fr); }
-    .about { grid-template-columns: 1fr; gap: 40px; }
-    .case-body { grid-template-columns: 1fr; }
-    .case-col { border-right: 0; border-bottom: 1px solid var(--edge); }
-    .job { grid-template-columns: 50px 1fr; }
-    .job p { grid-column: 2; }
-  }
-  /* Phone */
-  @media (max-width: 680px) {
-    .wrap { padding: 0 18px; }
-    .links a:not(.btn) { display: none; }
-    .hero { min-height: 0; padding: 60px 0 30px; }
-    .stack-title { font-size: 10.6vw; }
-    .stack-title .l1 { padding-left: .5em; }
-    .stack-title .l3 { padding-left: 0; }
-    .squiggle { width: 1.5em; top: -1em; right: 0; }
-    .hero-foot { margin-top: 60px; }
-    .hero-foot p { font-size: 17px; }
-    .actions { width: 100%; }
-    .actions .btn { flex: 1; justify-content: center; }
-    section { padding: 76px 0; }
-    .sec-lead { margin-bottom: 36px; font-size: 17px; }
-    .cards, .services { grid-template-columns: 1fr; }
-    .card { min-height: 0; }
-    .about-text p:first-child { font-size: 21px; }
-    .case-top { padding: 28px 22px 0; }
-    .case-col { padding: 26px 22px 28px; }
-    .ledger { margin: 0 14px 18px; font-size: 12px; }
-    .lrow { grid-template-columns: 1fr 70px 70px; padding: 9px 12px; }
-    .ledger-cap { padding: 11px 12px; }
-    .job { grid-template-columns: 1fr; gap: 12px; padding: 24px 22px; }
-    .job p { grid-column: auto; }
-    .job .shape { display: none; }
-    .contact { padding: 90px 0; }
-  }
-</style>
+<link rel="alternate" type="application/atom+xml" title="Toru's blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 </head>
 <body>
 
-<nav>
-  <div class="wrap nav">
-    <a href="#top" class="brand">
-      <svg class="shape star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg>
-      TORU.
-    </a>
-    <div class="links">
-      <a href="#projects">Projects</a>
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#contact">Contact</a>
-      <a href="Md_Ruhullahil_Kabir_CV.pdf" download class="btn btn-ink btn-sm">
-        CV
-        <svg fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg>
-      </a>
-    </div>
-  </div>
-</nav>
+{% include nav.html %}
 
 <main>
 <header class="hero" id="top">
@@ -488,6 +233,25 @@
   </div>
 </section>
 
+<section id="blog" style="padding-top:20px">
+  <div class="wrap">
+    <h2 class="sec-title display reveal">Writing <svg class="shape tri" viewBox="0 0 24 24" fill="currentColor"><path d="M3 21 L19 3 L21 22 Z"/></svg></h2>
+    <p class="sec-lead reveal">Notes from building on Odoo. Things that worked, things that broke, and what I learned fixing them.</p>
+    {% if site.posts.size > 0 %}
+    <div class="posts">
+      {% for post in site.posts limit:3 %}{% include post-card.html post=post %}{% endfor %}
+    </div>
+    <p class="more reveal"><a href="/blog/">Read all posts →</a></p>
+    {% else %}
+    <div class="card empty reveal">
+      <span class="shape diamond"></span>
+      <h3>First post coming soon</h3>
+      <p>I'm writing it now. Check back in a little while.</p>
+    </div>
+    {% endif %}
+  </div>
+</section>
+
 <section class="contact" id="contact">
   <div class="wrap">
     <h2 class="big display reveal">
@@ -508,24 +272,6 @@
 </section>
 </main>
 
-<footer>
-  <div class="wrap foot-row">
-    <span>© <span id="year">2026</span> Md. Ruhullahil Kabir · Dhaka, Bangladesh</span>
-    <div class="socials">
-      <a href="https://github.com/ruhullahil" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/in/ruhullahil-kabir-8a9b5510a" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://twitter.com/ruhullahil" target="_blank" rel="noopener">X</a>
-      <a href="mailto:ruhullahilkabir@gmail.com">Email</a>
-    </div>
-  </div>
-</footer>
-
-<script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-  const io = new IntersectionObserver(entries => entries.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-  }), { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-</script>
+{% include footer.html %}
 </body>
 </html>
