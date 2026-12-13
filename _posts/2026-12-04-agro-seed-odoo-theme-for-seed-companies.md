@@ -7,7 +7,7 @@ image: /assets/img/agro-seed-cover.png
 
 In most of rural Bangladesh, nobody buys seed online. A farmer walks to the shop in the bazaar, looks at the packets on the shelf and asks the shopkeeper which one is good this season. The shopkeeper asks the dealer. The dealer, if he is lucky, has a leaflet from the company.
 
-That chain is how most of our food starts. This post is about a small thing I built to make it a bit shorter: an Odoo website theme for seed companies, called **Agro Seed**.
+That chain is how most of our food starts. This post is about a small thing I built to make it a bit shorter: an Odoo website theme for seed companies, called **Agro Seed**. It is on the [Odoo Apps Store](https://apps.odoo.com/apps/themes/20.0/theme_ret_agro_seed).
 
 ![The Agro Seed theme on desktop and on a phone](/assets/img/agro-seed-cover.png)
 
@@ -109,6 +109,10 @@ Here a website is read on a phone more than on a computer, often a cheap one on 
 
 ![The homepage and the product cards on a phone](/assets/img/agro-seed-mobile.jpg)
 
+## Get the theme
+
+Agro Seed is on the Odoo Apps Store: **[Agro Seed on apps.odoo.com](https://apps.odoo.com/apps/themes/20.0/theme_ret_agro_seed)**. Install it on Odoo 20 with the Website and eCommerce apps, then choose it in the website's theme screen.
+
 ## See it in two minutes
 
 The video shows the whole thing: the pages the theme builds, the blocks in the editor, changing card styles and icon sizes, and switching the seed category.
@@ -144,6 +148,8 @@ If the video does not load, [watch it on YouTube](https://youtu.be/wtincjOPzQs).
 - **Anything that depends on database IDs has to be resolved in that database.** Never hard-code them in XML.
 - **Design for the cheapest phone first.** The desktop version takes care of itself.
 
-Agro Seed is built for Odoo 20 and needs the Website and eCommerce apps. I am preparing it for the Odoo Apps Store. If you run a seed company, an agro dealership or a farmer cooperative and want your catalogue online before the next planting season, you can reach me through this site.
+Agro Seed is built for Odoo 20 and needs the Website and eCommerce apps. You can get it on the [Odoo Apps Store](https://apps.odoo.com/apps/themes/20.0/theme_ret_agro_seed). If you run a seed company, an agro dealership or a farmer cooperative and want your catalogue online before the next planting season, you can reach me through this site.
+
+- Odoo Apps Store: <https://apps.odoo.com/apps/themes/20.0/theme_ret_agro_seed>
 
 — Toru

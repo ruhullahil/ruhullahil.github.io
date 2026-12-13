@@ -9,7 +9,7 @@ Open Facebook in Dhaka and you will find dozens of organic food sellers. Raw hon
 
 But look at how they sell. A photo, a price "in the inbox", a phone number. Orders arrive as messages and calls, and someone writes them in a notebook or a spreadsheet at the end of the day.
 
-This post is about what that costs a small organic business, and about a theme I built for Odoo 20, called **Organic Food**, that turns that page into a real shop.
+This post is about what that costs a small organic business, and about a theme I built for Odoo 20, called **Organic Food**, that turns that page into a real shop. It is on the [Odoo Apps Store](https://apps.odoo.com/apps/themes/20.0/theme_rt_organic_food).
 
 ![The Organic Food theme on desktop and on a phone](/assets/img/organic-food-cover.png)
 
@@ -82,6 +82,10 @@ Most of these customers will order from a phone. Every block stacks for small sc
 
 ![The homepage and the product tabs on a phone](/assets/img/organic-food-mobile.jpg)
 
+## Get the theme
+
+Organic Food is on the Odoo Apps Store: **[Organic Food on apps.odoo.com](https://apps.odoo.com/apps/themes/20.0/theme_rt_organic_food)**. Install it on Odoo 20 with the Website and eCommerce apps, then choose it in the website's theme screen.
+
 ## See it in action
 
 The video walks through the whole thing: the problem, the shop the theme builds, the mega menus, adding a product to the cart, the blocks and settings in the editor, and the phone view.
@@ -116,6 +120,8 @@ All eight pass on Odoo 20.
 - **Build for the person who edits it next week.** Blocks, sidebar settings and reusable mega menus matter more than the first screenshot.
 - **Test the whole path.** From applying the theme to a product in the cart, in a browser, on a fresh database.
 
-Organic Food is built for Odoo 20 and needs the Website and eCommerce apps. If you sell organic food, farm products or groceries, and you want to stop guessing which products, customers and campaigns work, you can reach me through this site.
+Organic Food is built for Odoo 20 and needs the Website and eCommerce apps. You can get it on the [Odoo Apps Store](https://apps.odoo.com/apps/themes/20.0/theme_rt_organic_food). If you sell organic food, farm products or groceries, and you want to stop guessing which products, customers and campaigns work, you can reach me through this site.
+
+- Odoo Apps Store: <https://apps.odoo.com/apps/themes/20.0/theme_rt_organic_food>
 
 — Toru
