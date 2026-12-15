@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="Inter, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#151515"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1F6B3A"/></marker>
+  </defs>
+  <rect width="1200" height="560" fill="#e6e5e2"/>
+
+  <text x="40" y="52" font-size="15" font-weight="700" fill="#6b6a67" letter-spacing="2">BEFORE: THE ANSWER TRAVELS BY PHONE</text>
+  <g stroke="#151515" stroke-width="2">
+    <rect x="40" y="72" width="240" height="110" rx="18" fill="#f2f1ee"/>
+    <rect x="330" y="72" width="240" height="110" rx="18" fill="#f2f1ee"/>
+    <rect x="620" y="72" width="240" height="110" rx="18" fill="#f2f1ee"/>
+    <rect x="910" y="72" width="250" height="110" rx="18" fill="#f2f1ee"/>
+  </g>
+  <g font-size="19" font-weight="800" text-anchor="middle" fill="#151515">
+    <text x="160" y="120">Farmer</text><text x="450" y="120">Dealer</text><text x="740" y="120">Sales officer</text><text x="1035" y="120">Nutritionist</text>
+  </g>
+  <g font-size="15" text-anchor="middle" fill="#4a4947">
+    <text x="160" y="146">which feed this week?</text><text x="450" y="146">answers from memory</text><text x="740" y="146">calls the office</text><text x="1035" y="146">has the right answer</text>
+  </g>
+  <g stroke="#151515" stroke-width="2" fill="none" marker-end="url(#a)">
+    <path d="M280 127 H326"/><path d="M570 127 H616"/><path d="M860 127 H906"/>
+  </g>
+
+  <text x="40" y="262" font-size="15" font-weight="700" fill="#6b6a67" letter-spacing="2">AFTER: THE ANSWER IS ON THE PAGE</text>
+  <rect x="40" y="337" width="240" height="110" rx="18" fill="#f2f1ee" stroke="#151515" stroke-width="2"/>
+  <text x="160" y="385" font-size="19" font-weight="800" text-anchor="middle" fill="#151515">Farmer or dealer</text>
+  <text x="160" y="411" font-size="15" text-anchor="middle" fill="#4a4947">opens the site on a phone</text>
+  <rect x="380" y="337" width="250" height="110" rx="18" fill="#1F6B3A"/>
+  <text x="505" y="385" font-size="19" font-weight="800" text-anchor="middle" fill="#ffffff">The feed mill's website</text>
+  <text x="505" y="411" font-size="15" text-anchor="middle" fill="#dcefe2">written by the nutritionist</text>
+  <path d="M280 392 H376" stroke="#151515" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <g stroke="#1F6B3A" stroke-width="2.5" fill="none" marker-end="url(#g)">
+    <path d="M630 377 C 690 377, 680 307, 736 307"/><path d="M630 387 C 690 387, 690 367, 736 367"/>
+    <path d="M630 397 C 690 397, 690 427, 736 427"/><path d="M630 407 C 690 407, 680 487, 736 487"/>
+  </g>
+  <g fill="#dcefe2" stroke="#1F6B3A" stroke-width="2">
+    <rect x="740" y="282" width="420" height="50" rx="12"/><rect x="740" y="342" width="420" height="50" rx="12"/>
+    <rect x="740" y="402" width="420" height="50" rx="12"/><rect x="740" y="462" width="420" height="50" rx="12"/>
+  </g>
+  <g font-size="16" font-weight="700" text-anchor="middle" fill="#151515">
+    <text x="950" y="313">Which feed? Range by species and stage</text>
+    <text x="950" y="373">How much? Feeding guide by week</text>
+    <text x="950" y="433">Can I trust it? Mill process and lab checks</text>
+    <text x="950" y="493">Still not sure? Form with the division</text>
+  </g>
+</svg>
